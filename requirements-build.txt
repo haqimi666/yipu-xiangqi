@@ -1,0 +1,9 @@
+altgraph==0.17.5
+chardet==5.2.0
+packaging==26.4
+pefile==2024.8.26
+pyffish==0.0.91
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
+pywin32-ctypes==0.2.3
+setuptools==84.2.1
